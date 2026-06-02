@@ -1,0 +1,12 @@
+﻿@using simulation3.Areas.ViewModel.PositionVM
+@model AddPositionVM
+
+<form asp-controller="Position" asp-action="Add" method="post">
+    <div class="mb-3">
+        <label for="Name" class="form-label">Name</label>
+        <input asp-for="Name" type="text" class="form-control" id="Name" aria-describedby="Name">
+        <span asp-validation-for="Name"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+</form>
